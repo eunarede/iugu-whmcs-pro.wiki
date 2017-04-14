@@ -10,7 +10,7 @@ Clique em **Adicionar Novo Administrador** e especifique os seguintes parametros
 * Sobrenome: de sua preferencia
 * Email: insira um endereço válido de preferência
 * Nome de Usuário: **iugupro** (não altere este nome de usuário)
-* Senha: o intuito deste usuário não é para utilização através do portal, insira uma senha complexa
+* Senha: o intuito deste usuário não é para utilização através do portal, **insira uma senha complexa**
 
 Os demais campos são opcionais.
 
