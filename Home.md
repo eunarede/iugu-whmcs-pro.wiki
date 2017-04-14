@@ -2,6 +2,7 @@ Este Wiki contém informações acerca da instalação, configuração e utiliza
 
 * [Requerimentos](requerimentos)
 * [instalação](instalacao)
+* [Configuração](configuracao)
 
 
 Este módulo foi últil para você? Ajude a manter o seu desenvolvimento ou simplesmente mostre sua gratidão doando para o seu desenvolvedor:
