@@ -30,7 +30,3 @@ Após a ativação do módulo, acesse sua configuração e prencha os campos:
 ![](imgs/3-token-iugu.png)
 
 > Utilize um Token da versão LIVE para o ambiente de produção e TEST para ambiente de homologação
-
-### Desative o armazenamento de cartão de crédito
-
-É primoridal para o correto funcionamento deste módulo a desativação da opção `Desativar Armazenamento de Cartões de Crédito` em **Opções>>Configurações Gerais>>Segurança**
